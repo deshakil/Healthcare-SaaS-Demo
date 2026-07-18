@@ -1,0 +1,1340 @@
+[
+  {
+    "id": "pat_0001",
+    "mrn": "MRN-507152",
+    "firstName": "James",
+    "lastName": "Okafor",
+    "fullName": "James Okafor",
+    "initials": "JO",
+    "dateOfBirth": "1943-05-30",
+    "age": 83,
+    "gender": "Male",
+    "bloodType": "O+",
+    "phone": "(710) 555-8324",
+    "email": "james.okafor@example.com",
+    "address": {
+      "street": "2876 Bayberry Rd",
+      "city": "Boston",
+      "state": "MA",
+      "zip": "02155"
+    },
+    "insurance": {
+      "provider": "UnitedHealthcare",
+      "plan": "Navigate HMO",
+      "memberId": "X923036915",
+      "groupNumber": "GRP-85380"
+    },
+    "emergencyContact": {
+      "name": "James Okafor",
+      "relationship": "Partner",
+      "phone": "(806) 555-9915"
+    },
+    "primaryPhysicianId": "doc_002",
+    "department": "Endocrinology",
+    "status": "Critical",
+    "riskLevel": "High",
+    "allergies": [],
+    "conditions": [
+      "Migraine",
+      "Atrial fibrillation"
+    ],
+    "vitals": {
+      "heightCm": 167,
+      "weightKg": 73,
+      "bmi": 26.2,
+      "bloodPressure": "121/82",
+      "heartRate": 71,
+      "temperatureC": 36.8,
+      "respiratoryRate": 18,
+      "oxygenSaturation": 98
+    },
+    "registeredAt": "2024-12-15T16:11:49.557Z",
+    "lastVisitOffsetMinutes": 70405,
+    "consultationCount": 1,
+    "tags": []
+  },
+  {
+    "id": "pat_0002",
+    "mrn": "MRN-655359",
+    "firstName": "Priya",
+    "lastName": "Nair",
+    "fullName": "Priya Nair",
+    "initials": "PN",
+    "dateOfBirth": "1978-07-25",
+    "age": 48,
+    "gender": "Female",
+    "bloodType": "B+",
+    "phone": "(790) 555-5127",
+    "email": "priya.nair@example.com",
+    "address": {
+      "street": "1544 Riverside Ave",
+      "city": "Worcester",
+      "state": "MA",
+      "zip": "01617"
+    },
+    "insurance": {
+      "provider": "Aetna",
+      "plan": "Open Access",
+      "memberId": "X174620009",
+      "groupNumber": "GRP-45719"
+    },
+    "emergencyContact": {
+      "name": "Amara Nair",
+      "relationship": "Sibling",
+      "phone": "(500) 555-4340"
+    },
+    "primaryPhysicianId": "doc_004",
+    "department": "Oncology",
+    "status": "Admitted",
+    "riskLevel": "Moderate",
+    "allergies": [],
+    "conditions": [
+      "Migraine",
+      "Type 2 diabetes mellitus"
+    ],
+    "vitals": {
+      "heightCm": 171,
+      "weightKg": 58,
+      "bmi": 19.8,
+      "bloodPressure": "132/96",
+      "heartRate": 62,
+      "temperatureC": 36.7,
+      "respiratoryRate": 19,
+      "oxygenSaturation": 94
+    },
+    "registeredAt": "2024-06-06T16:11:49.557Z",
+    "lastVisitOffsetMinutes": 75906,
+    "consultationCount": 1,
+    "tags": []
+  },
+  {
+    "id": "pat_0003",
+    "mrn": "MRN-179836",
+    "firstName": "Sofia",
+    "lastName": "Alvarez",
+    "fullName": "Sofia Alvarez",
+    "initials": "SA",
+    "dateOfBirth": "1971-11-20",
+    "age": 54,
+    "gender": "Female",
+    "bloodType": "AB+",
+    "phone": "(265) 555-7873",
+    "email": "sofia.alvarez@example.com",
+    "address": {
+      "street": "2865 Riverside Ave",
+      "city": "Portland",
+      "state": "ME",
+      "zip": "04119"
+    },
+    "insurance": {
+      "provider": "Harvard Pilgrim",
+      "plan": "ElevateHealth",
+      "memberId": "W813239201",
+      "groupNumber": "GRP-69222"
+    },
+    "emergencyContact": {
+      "name": "Isabella Alvarez",
+      "relationship": "Friend",
+      "phone": "(925) 555-2895"
+    },
+    "primaryPhysicianId": "doc_001",
+    "department": "Cardiology",
+    "status": "Admitted",
+    "riskLevel": "Moderate",
+    "allergies": [],
+    "conditions": [
+      "Congestive heart failure"
+    ],
+    "vitals": {
+      "heightCm": 157,
+      "weightKg": 90,
+      "bmi": 36.5,
+      "bloodPressure": "144/94",
+      "heartRate": 84,
+      "temperatureC": 37.4,
+      "respiratoryRate": 19,
+      "oxygenSaturation": 98
+    },
+    "registeredAt": "2024-06-04T16:11:49.557Z",
+    "lastVisitOffsetMinutes": 689,
+    "consultationCount": 2,
+    "tags": [
+      "Telehealth"
+    ]
+  },
+  {
+    "id": "pat_0004",
+    "mrn": "MRN-879674",
+    "firstName": "Marco",
+    "lastName": "Reyes",
+    "fullName": "Marco Reyes",
+    "initials": "MR",
+    "dateOfBirth": "1965-05-21",
+    "age": 61,
+    "gender": "Male",
+    "bloodType": "A+",
+    "phone": "(458) 555-7468",
+    "email": "marco.reyes@example.com",
+    "address": {
+      "street": "1232 Willow Bend",
+      "city": "Portland",
+      "state": "ME",
+      "zip": "04116"
+    },
+    "insurance": {
+      "provider": "Blue Cross Blue Shield",
+      "plan": "Premier PPO",
+      "memberId": "W722298427",
+      "groupNumber": "GRP-92263"
+    },
+    "emergencyContact": {
+      "name": "Daniel Reyes",
+      "relationship": "Child",
+      "phone": "(811) 555-4883"
+    },
+    "primaryPhysicianId": "doc_004",
+    "department": "Oncology",
+    "status": "Active",
+    "riskLevel": "Moderate",
+    "allergies": [
+      "Peanuts",
+      "Ibuprofen"
+    ],
+    "conditions": [
+      "Congestive heart failure",
+      "Chronic kidney disease, stage 3"
+    ],
+    "vitals": {
+      "heightCm": 187,
+      "weightKg": 77,
+      "bmi": 22,
+      "bloodPressure": "122/71",
+      "heartRate": 80,
+      "temperatureC": 36.6,
+      "respiratoryRate": 15,
+      "oxygenSaturation": 95
+    },
+    "registeredAt": "2025-01-11T16:11:49.557Z",
+    "lastVisitOffsetMinutes": 64373,
+    "consultationCount": 1,
+    "tags": []
+  },
+  {
+    "id": "pat_0005",
+    "mrn": "MRN-773620",
+    "firstName": "Hannah",
+    "lastName": "Weiss",
+    "fullName": "Hannah Weiss",
+    "initials": "HW",
+    "dateOfBirth": "1975-05-21",
+    "age": 51,
+    "gender": "Female",
+    "bloodType": "AB+",
+    "phone": "(449) 555-8876",
+    "email": "hannah.weiss@example.com",
+    "address": {
+      "street": "1395 Maple Grove Rd",
+      "city": "New Haven",
+      "state": "CT",
+      "zip": "06587"
+    },
+    "insurance": {
+      "provider": "Cigna",
+      "plan": "Connect",
+      "memberId": "W618606618",
+      "groupNumber": "GRP-22026"
+    },
+    "emergencyContact": {
+      "name": "Grace Weiss",
+      "relationship": "Spouse",
+      "phone": "(344) 555-3384"
+    },
+    "primaryPhysicianId": "doc_005",
+    "department": "Internal Medicine",
+    "status": "Discharged",
+    "riskLevel": "Low",
+    "allergies": [],
+    "conditions": [
+      "Type 2 diabetes mellitus"
+    ],
+    "vitals": {
+      "heightCm": 185,
+      "weightKg": 96,
+      "bmi": 28,
+      "bloodPressure": "118/93",
+      "heartRate": 60,
+      "temperatureC": 37,
+      "respiratoryRate": 18,
+      "oxygenSaturation": 100
+    },
+    "registeredAt": "2023-09-19T16:11:49.557Z",
+    "lastVisitOffsetMinutes": 148,
+    "consultationCount": 2,
+    "tags": []
+  },
+  {
+    "id": "pat_0006",
+    "mrn": "MRN-816824",
+    "firstName": "David",
+    "lastName": "Park",
+    "fullName": "David Park",
+    "initials": "DP",
+    "dateOfBirth": "1991-10-31",
+    "age": 34,
+    "gender": "Male",
+    "bloodType": "O+",
+    "phone": "(710) 555-6270",
+    "email": "david.park@example.com",
+    "address": {
+      "street": "2201 Oakwood Dr",
+      "city": "Cambridge",
+      "state": "MA",
+      "zip": "02112"
+    },
+    "insurance": {
+      "provider": "Cigna",
+      "plan": "LocalPlus",
+      "memberId": "M219631530",
+      "groupNumber": "GRP-62234"
+    },
+    "emergencyContact": {
+      "name": "Omar Park",
+      "relationship": "Sibling",
+      "phone": "(457) 555-4267"
+    },
+    "primaryPhysicianId": "doc_003",
+    "department": "Neurology",
+    "status": "Admitted",
+    "riskLevel": "Moderate",
+    "allergies": [],
+    "conditions": [],
+    "vitals": {
+      "heightCm": 186,
+      "weightKg": 55,
+      "bmi": 15.9,
+      "bloodPressure": "123/67",
+      "heartRate": 58,
+      "temperatureC": 37.2,
+      "respiratoryRate": 12,
+      "oxygenSaturation": 99
+    },
+    "registeredAt": "2025-02-28T16:11:49.557Z",
+    "lastVisitOffsetMinutes": 1969,
+    "consultationCount": 1,
+    "tags": []
+  },
+  {
+    "id": "pat_0007",
+    "mrn": "MRN-195582",
+    "firstName": "Elena",
+    "lastName": "Duarte",
+    "fullName": "Elena Duarte",
+    "initials": "ED",
+    "dateOfBirth": "1961-09-24",
+    "age": 64,
+    "gender": "Female",
+    "bloodType": "O-",
+    "phone": "(237) 555-1006",
+    "email": "elena.duarte@example.com",
+    "address": {
+      "street": "1053 Harborview Ln",
+      "city": "New Haven",
+      "state": "CT",
+      "zip": "06598"
+    },
+    "insurance": {
+      "provider": "Aetna",
+      "plan": "Open Access",
+      "memberId": "H314135206",
+      "groupNumber": "GRP-37999"
+    },
+    "emergencyContact": {
+      "name": "Yuki Duarte",
+      "relationship": "Parent",
+      "phone": "(805) 555-6690"
+    },
+    "primaryPhysicianId": "doc_001",
+    "department": "Cardiology",
+    "status": "In Progress",
+    "riskLevel": "Moderate",
+    "allergies": [],
+    "conditions": [
+      "Major depressive disorder",
+      "Asthma"
+    ],
+    "vitals": {
+      "heightCm": 188,
+      "weightKg": 73,
+      "bmi": 20.7,
+      "bloodPressure": "113/87",
+      "heartRate": 96,
+      "temperatureC": 37,
+      "respiratoryRate": 19,
+      "oxygenSaturation": 95
+    },
+    "registeredAt": "2023-12-29T16:11:49.557Z",
+    "lastVisitOffsetMinutes": 15978,
+    "consultationCount": 2,
+    "tags": [
+      "Follow-up due"
+    ]
+  },
+  {
+    "id": "pat_0008",
+    "mrn": "MRN-893549",
+    "firstName": "Thomas",
+    "lastName": "Wright",
+    "fullName": "Thomas Wright",
+    "initials": "TW",
+    "dateOfBirth": "1958-07-31",
+    "age": 68,
+    "gender": "Male",
+    "bloodType": "A-",
+    "phone": "(738) 555-6590",
+    "email": "thomas.wright@example.com",
+    "address": {
+      "street": "149 Chestnut Hill Rd",
+      "city": "Portland",
+      "state": "ME",
+      "zip": "04179"
+    },
+    "insurance": {
+      "provider": "Harvard Pilgrim",
+      "plan": "ElevateHealth",
+      "memberId": "H292183828",
+      "groupNumber": "GRP-29132"
+    },
+    "emergencyContact": {
+      "name": "Noah Wright",
+      "relationship": "Parent",
+      "phone": "(477) 555-9423"
+    },
+    "primaryPhysicianId": "doc_003",
+    "department": "Neurology",
+    "status": "Active",
+    "riskLevel": "Moderate",
+    "allergies": [],
+    "conditions": [
+      "Generalized anxiety disorder",
+      "Migraine"
+    ],
+    "vitals": {
+      "heightCm": 161,
+      "weightKg": 105,
+      "bmi": 40.5,
+      "bloodPressure": "109/87",
+      "heartRate": 71,
+      "temperatureC": 36.7,
+      "respiratoryRate": 19,
+      "oxygenSaturation": 100
+    },
+    "registeredAt": "2025-01-30T16:11:49.557Z",
+    "lastVisitOffsetMinutes": 2107,
+    "consultationCount": 3,
+    "tags": []
+  },
+  {
+    "id": "pat_0009",
+    "mrn": "MRN-445295",
+    "firstName": "Amara",
+    "lastName": "Diallo",
+    "fullName": "Amara Diallo",
+    "initials": "AD",
+    "dateOfBirth": "1949-11-15",
+    "age": 76,
+    "gender": "Female",
+    "bloodType": "B-",
+    "phone": "(385) 555-8003",
+    "email": "amara.diallo@example.com",
+    "address": {
+      "street": "672 Summit Ave",
+      "city": "Hartford",
+      "state": "CT",
+      "zip": "06137"
+    },
+    "insurance": {
+      "provider": "Blue Cross Blue Shield",
+      "plan": "HMO Choice",
+      "memberId": "M565045764",
+      "groupNumber": "GRP-78311"
+    },
+    "emergencyContact": {
+      "name": "Daniel Diallo",
+      "relationship": "Child",
+      "phone": "(803) 555-1328"
+    },
+    "primaryPhysicianId": "doc_004",
+    "department": "Oncology",
+    "status": "In Progress",
+    "riskLevel": "Moderate",
+    "allergies": [],
+    "conditions": [
+      "Insomnia",
+      "Major depressive disorder",
+      "Hypothyroidism"
+    ],
+    "vitals": {
+      "heightCm": 162,
+      "weightKg": 88,
+      "bmi": 33.5,
+      "bloodPressure": "133/95",
+      "heartRate": 60,
+      "temperatureC": 36.5,
+      "respiratoryRate": 19,
+      "oxygenSaturation": 94
+    },
+    "registeredAt": "2025-09-03T16:11:49.557Z",
+    "lastVisitOffsetMinutes": 229674,
+    "consultationCount": 1,
+    "tags": [
+      "Chronic care"
+    ]
+  },
+  {
+    "id": "pat_0010",
+    "mrn": "MRN-928150",
+    "firstName": "Kenji",
+    "lastName": "Tanaka",
+    "fullName": "Kenji Tanaka",
+    "initials": "KT",
+    "dateOfBirth": "1947-08-23",
+    "age": 78,
+    "gender": "Male",
+    "bloodType": "A-",
+    "phone": "(214) 555-8406",
+    "email": "kenji.tanaka@example.com",
+    "address": {
+      "street": "3962 Riverside Ave",
+      "city": "Worcester",
+      "state": "MA",
+      "zip": "01615"
+    },
+    "insurance": {
+      "provider": "Cigna",
+      "plan": "LocalPlus",
+      "memberId": "M856259960",
+      "groupNumber": "GRP-53393"
+    },
+    "emergencyContact": {
+      "name": "Benjamin Tanaka",
+      "relationship": "Parent",
+      "phone": "(248) 555-1563"
+    },
+    "primaryPhysicianId": "doc_004",
+    "department": "Oncology",
+    "status": "Critical",
+    "riskLevel": "High",
+    "allergies": [],
+    "conditions": [
+      "Peripheral neuropathy",
+      "Generalized anxiety disorder"
+    ],
+    "vitals": {
+      "heightCm": 191,
+      "weightKg": 94,
+      "bmi": 25.8,
+      "bloodPressure": "151/89",
+      "heartRate": 62,
+      "temperatureC": 36.8,
+      "respiratoryRate": 19,
+      "oxygenSaturation": 96
+    },
+    "registeredAt": "2022-08-01T16:11:49.557Z",
+    "lastVisitOffsetMinutes": 3092,
+    "consultationCount": 1,
+    "tags": [
+      "Chronic care"
+    ]
+  },
+  {
+    "id": "pat_0011",
+    "mrn": "MRN-295624",
+    "firstName": "Fatima",
+    "lastName": "Al-Sayed",
+    "fullName": "Fatima Al-Sayed",
+    "initials": "FA",
+    "dateOfBirth": "1962-03-31",
+    "age": 64,
+    "gender": "Female",
+    "bloodType": "AB+",
+    "phone": "(332) 555-7099",
+    "email": "fatima.alsayed@example.com",
+    "address": {
+      "street": "1807 Cedar Lane",
+      "city": "Manchester",
+      "state": "NH",
+      "zip": "03143"
+    },
+    "insurance": {
+      "provider": "Cigna",
+      "plan": "Connect",
+      "memberId": "H365905903",
+      "groupNumber": "GRP-32756"
+    },
+    "emergencyContact": {
+      "name": "Priya Al-Sayed",
+      "relationship": "Spouse",
+      "phone": "(532) 555-7778"
+    },
+    "primaryPhysicianId": "doc_003",
+    "department": "Neurology",
+    "status": "Admitted",
+    "riskLevel": "Low",
+    "allergies": [
+      "Latex"
+    ],
+    "conditions": [],
+    "vitals": {
+      "heightCm": 167,
+      "weightKg": 69,
+      "bmi": 24.7,
+      "bloodPressure": "117/83",
+      "heartRate": 94,
+      "temperatureC": 36.8,
+      "respiratoryRate": 20,
+      "oxygenSaturation": 96
+    },
+    "registeredAt": "2025-10-14T16:11:49.557Z",
+    "lastVisitOffsetMinutes": 10103,
+    "consultationCount": 2,
+    "tags": [
+      "New",
+      "Research"
+    ]
+  },
+  {
+    "id": "pat_0012",
+    "mrn": "MRN-990664",
+    "firstName": "Liam",
+    "lastName": "O'Brien",
+    "fullName": "Liam O'Brien",
+    "initials": "LO",
+    "dateOfBirth": "1944-01-09",
+    "age": 82,
+    "gender": "Male",
+    "bloodType": "O+",
+    "phone": "(715) 555-9860",
+    "email": "liam.obrien@example.com",
+    "address": {
+      "street": "3843 Riverside Ave",
+      "city": "New Haven",
+      "state": "CT",
+      "zip": "06557"
+    },
+    "insurance": {
+      "provider": "UnitedHealthcare",
+      "plan": "Options PPO",
+      "memberId": "X388194976",
+      "groupNumber": "GRP-47022"
+    },
+    "emergencyContact": {
+      "name": "Sofia O'Brien",
+      "relationship": "Parent",
+      "phone": "(711) 555-5297"
+    },
+    "primaryPhysicianId": "doc_001",
+    "department": "Cardiology",
+    "status": "Observation",
+    "riskLevel": "Moderate",
+    "allergies": [
+      "Codeine"
+    ],
+    "conditions": [
+      "Generalized anxiety disorder",
+      "Vitamin D deficiency"
+    ],
+    "vitals": {
+      "heightCm": 169,
+      "weightKg": 71,
+      "bmi": 24.9,
+      "bloodPressure": "147/92",
+      "heartRate": 68,
+      "temperatureC": 36.8,
+      "respiratoryRate": 17,
+      "oxygenSaturation": 94
+    },
+    "registeredAt": "2024-04-13T16:11:49.557Z",
+    "lastVisitOffsetMinutes": 84470,
+    "consultationCount": 3,
+    "tags": [
+      "Research"
+    ]
+  },
+  {
+    "id": "pat_0013",
+    "mrn": "MRN-396876",
+    "firstName": "Yuki",
+    "lastName": "Sato",
+    "fullName": "Yuki Sato",
+    "initials": "YS",
+    "dateOfBirth": "1984-05-10",
+    "age": 42,
+    "gender": "Female",
+    "bloodType": "A-",
+    "phone": "(950) 555-3502",
+    "email": "yuki.sato@example.com",
+    "address": {
+      "street": "336 Maple Grove Rd",
+      "city": "Portland",
+      "state": "ME",
+      "zip": "04137"
+    },
+    "insurance": {
+      "provider": "Blue Cross Blue Shield",
+      "plan": "Premier PPO",
+      "memberId": "M555233922",
+      "groupNumber": "GRP-18821"
+    },
+    "emergencyContact": {
+      "name": "Mateo Sato",
+      "relationship": "Child",
+      "phone": "(580) 555-3917"
+    },
+    "primaryPhysicianId": "doc_005",
+    "department": "Internal Medicine",
+    "status": "In Progress",
+    "riskLevel": "Moderate",
+    "allergies": [],
+    "conditions": [
+      "Obesity"
+    ],
+    "vitals": {
+      "heightCm": 162,
+      "weightKg": 60,
+      "bmi": 22.9,
+      "bloodPressure": "123/67",
+      "heartRate": 87,
+      "temperatureC": 36.5,
+      "respiratoryRate": 14,
+      "oxygenSaturation": 100
+    },
+    "registeredAt": "2024-11-16T16:11:49.557Z",
+    "lastVisitOffsetMinutes": 11812,
+    "consultationCount": 3,
+    "tags": [
+      "VIP"
+    ]
+  },
+  {
+    "id": "pat_0014",
+    "mrn": "MRN-508509",
+    "firstName": "Omar",
+    "lastName": "Haddad",
+    "fullName": "Omar Haddad",
+    "initials": "OH",
+    "dateOfBirth": "1968-09-13",
+    "age": 57,
+    "gender": "Male",
+    "bloodType": "B-",
+    "phone": "(728) 555-7513",
+    "email": "omar.haddad@example.com",
+    "address": {
+      "street": "3728 Willow Bend",
+      "city": "Hartford",
+      "state": "CT",
+      "zip": "06141"
+    },
+    "insurance": {
+      "provider": "Harvard Pilgrim",
+      "plan": "Best Buy HMO",
+      "memberId": "X721590259",
+      "groupNumber": "GRP-63274"
+    },
+    "emergencyContact": {
+      "name": "Aisha Haddad",
+      "relationship": "Sibling",
+      "phone": "(539) 555-5035"
+    },
+    "primaryPhysicianId": "doc_003",
+    "department": "Neurology",
+    "status": "Stable",
+    "riskLevel": "Moderate",
+    "allergies": [],
+    "conditions": [
+      "Peripheral neuropathy",
+      "Atrial fibrillation",
+      "GERD"
+    ],
+    "vitals": {
+      "heightCm": 179,
+      "weightKg": 95,
+      "bmi": 29.6,
+      "bloodPressure": "124/78",
+      "heartRate": 90,
+      "temperatureC": 37.2,
+      "respiratoryRate": 20,
+      "oxygenSaturation": 96
+    },
+    "registeredAt": "2024-04-28T16:11:49.557Z",
+    "lastVisitOffsetMinutes": 2441,
+    "consultationCount": 4,
+    "tags": [
+      "Follow-up due",
+      "New"
+    ]
+  },
+  {
+    "id": "pat_0015",
+    "mrn": "MRN-857402",
+    "firstName": "Grace",
+    "lastName": "Mensah",
+    "fullName": "Grace Mensah",
+    "initials": "GM",
+    "dateOfBirth": "1970-05-27",
+    "age": 56,
+    "gender": "Female",
+    "bloodType": "B+",
+    "phone": "(671) 555-2204",
+    "email": "grace.mensah@example.com",
+    "address": {
+      "street": "1260 Harborview Ln",
+      "city": "Cambridge",
+      "state": "MA",
+      "zip": "02197"
+    },
+    "insurance": {
+      "provider": "UnitedHealthcare",
+      "plan": "Choice Plus",
+      "memberId": "X190071000",
+      "groupNumber": "GRP-87791"
+    },
+    "emergencyContact": {
+      "name": "Fatima Mensah",
+      "relationship": "Partner",
+      "phone": "(760) 555-9927"
+    },
+    "primaryPhysicianId": "doc_001",
+    "department": "Cardiology",
+    "status": "In Progress",
+    "riskLevel": "Moderate",
+    "allergies": [],
+    "conditions": [
+      "Peripheral neuropathy",
+      "Insomnia"
+    ],
+    "vitals": {
+      "heightCm": 175,
+      "weightKg": 77,
+      "bmi": 25.1,
+      "bloodPressure": "133/91",
+      "heartRate": 65,
+      "temperatureC": 37,
+      "respiratoryRate": 20,
+      "oxygenSaturation": 98
+    },
+    "registeredAt": "2025-05-24T16:11:49.557Z",
+    "lastVisitOffsetMinutes": 853,
+    "consultationCount": 4,
+    "tags": []
+  },
+  {
+    "id": "pat_0016",
+    "mrn": "MRN-426335",
+    "firstName": "Noah",
+    "lastName": "Feldman",
+    "fullName": "Noah Feldman",
+    "initials": "NF",
+    "dateOfBirth": "1954-03-01",
+    "age": 72,
+    "gender": "Male",
+    "bloodType": "O-",
+    "phone": "(583) 555-1480",
+    "email": "noah.feldman@example.com",
+    "address": {
+      "street": "2635 Cedar Lane",
+      "city": "Boston",
+      "state": "MA",
+      "zip": "02123"
+    },
+    "insurance": {
+      "provider": "UnitedHealthcare",
+      "plan": "Options PPO",
+      "memberId": "X431800278",
+      "groupNumber": "GRP-26003"
+    },
+    "emergencyContact": {
+      "name": "Kenji Feldman",
+      "relationship": "Spouse",
+      "phone": "(935) 555-9888"
+    },
+    "primaryPhysicianId": "doc_005",
+    "department": "Internal Medicine",
+    "status": "Critical",
+    "riskLevel": "High",
+    "allergies": [
+      "Ibuprofen",
+      "Shellfish"
+    ],
+    "conditions": [
+      "Type 2 diabetes mellitus",
+      "Essential hypertension"
+    ],
+    "vitals": {
+      "heightCm": 172,
+      "weightKg": 69,
+      "bmi": 23.3,
+      "bloodPressure": "129/81",
+      "heartRate": 76,
+      "temperatureC": 37,
+      "respiratoryRate": 18,
+      "oxygenSaturation": 96
+    },
+    "registeredAt": "2022-10-09T16:11:49.557Z",
+    "lastVisitOffsetMinutes": 13523,
+    "consultationCount": 2,
+    "tags": [
+      "Research"
+    ]
+  },
+  {
+    "id": "pat_0017",
+    "mrn": "MRN-954919",
+    "firstName": "Isabella",
+    "lastName": "Rossi",
+    "fullName": "Isabella Rossi",
+    "initials": "IR",
+    "dateOfBirth": "1952-01-02",
+    "age": 74,
+    "gender": "Female",
+    "bloodType": "A+",
+    "phone": "(648) 555-8897",
+    "email": "isabella.rossi@example.com",
+    "address": {
+      "street": "3619 Oakwood Dr",
+      "city": "Providence",
+      "state": "RI",
+      "zip": "02996"
+    },
+    "insurance": {
+      "provider": "UnitedHealthcare",
+      "plan": "Navigate HMO",
+      "memberId": "X467656199",
+      "groupNumber": "GRP-70119"
+    },
+    "emergencyContact": {
+      "name": "Marco Rossi",
+      "relationship": "Sibling",
+      "phone": "(978) 555-2085"
+    },
+    "primaryPhysicianId": "doc_001",
+    "department": "Cardiology",
+    "status": "Observation",
+    "riskLevel": "Moderate",
+    "allergies": [
+      "Aspirin"
+    ],
+    "conditions": [
+      "Insomnia",
+      "Hypothyroidism",
+      "Obesity"
+    ],
+    "vitals": {
+      "heightCm": 159,
+      "weightKg": 55,
+      "bmi": 21.8,
+      "bloodPressure": "125/72",
+      "heartRate": 62,
+      "temperatureC": 36.4,
+      "respiratoryRate": 20,
+      "oxygenSaturation": 94
+    },
+    "registeredAt": "2023-03-05T16:11:49.557Z",
+    "lastVisitOffsetMinutes": 1786,
+    "consultationCount": 2,
+    "tags": [
+      "Research"
+    ]
+  },
+  {
+    "id": "pat_0018",
+    "mrn": "MRN-463571",
+    "firstName": "Mateo",
+    "lastName": "Guzman",
+    "fullName": "Mateo Guzman",
+    "initials": "MG",
+    "dateOfBirth": "1971-10-17",
+    "age": 54,
+    "gender": "Male",
+    "bloodType": "AB+",
+    "phone": "(821) 555-5984",
+    "email": "mateo.guzman@example.com",
+    "address": {
+      "street": "3469 Oakwood Dr",
+      "city": "New Haven",
+      "state": "CT",
+      "zip": "06544"
+    },
+    "insurance": {
+      "provider": "UnitedHealthcare",
+      "plan": "Options PPO",
+      "memberId": "M866266803",
+      "groupNumber": "GRP-72280"
+    },
+    "emergencyContact": {
+      "name": "Amara Guzman",
+      "relationship": "Parent",
+      "phone": "(270) 555-8996"
+    },
+    "primaryPhysicianId": "doc_001",
+    "department": "Cardiology",
+    "status": "Observation",
+    "riskLevel": "Low",
+    "allergies": [],
+    "conditions": [],
+    "vitals": {
+      "heightCm": 175,
+      "weightKg": 92,
+      "bmi": 30,
+      "bloodPressure": "131/76",
+      "heartRate": 87,
+      "temperatureC": 36.8,
+      "respiratoryRate": 12,
+      "oxygenSaturation": 98
+    },
+    "registeredAt": "2024-08-17T16:11:49.557Z",
+    "lastVisitOffsetMinutes": 4170,
+    "consultationCount": 2,
+    "tags": [
+      "VIP",
+      "Chronic care"
+    ]
+  },
+  {
+    "id": "pat_0019",
+    "mrn": "MRN-315147",
+    "firstName": "Aisha",
+    "lastName": "Rahman",
+    "fullName": "Aisha Rahman",
+    "initials": "AR",
+    "dateOfBirth": "1971-04-07",
+    "age": 55,
+    "gender": "Female",
+    "bloodType": "AB+",
+    "phone": "(466) 555-4827",
+    "email": "aisha.rahman@example.com",
+    "address": {
+      "street": "1042 Harborview Ln",
+      "city": "Worcester",
+      "state": "MA",
+      "zip": "01618"
+    },
+    "insurance": {
+      "provider": "UnitedHealthcare",
+      "plan": "Navigate HMO",
+      "memberId": "X522533700",
+      "groupNumber": "GRP-75681"
+    },
+    "emergencyContact": {
+      "name": "Thomas Rahman",
+      "relationship": "Partner",
+      "phone": "(635) 555-3551"
+    },
+    "primaryPhysicianId": "doc_002",
+    "department": "Endocrinology",
+    "status": "Admitted",
+    "riskLevel": "Moderate",
+    "allergies": [],
+    "conditions": [
+      "Major depressive disorder",
+      "Hyperlipidemia"
+    ],
+    "vitals": {
+      "heightCm": 170,
+      "weightKg": 103,
+      "bmi": 35.6,
+      "bloodPressure": "136/90",
+      "heartRate": 80,
+      "temperatureC": 36.6,
+      "respiratoryRate": 17,
+      "oxygenSaturation": 99
+    },
+    "registeredAt": "2023-11-05T16:11:49.557Z",
+    "lastVisitOffsetMinutes": 2813,
+    "consultationCount": 4,
+    "tags": [
+      "Follow-up due"
+    ]
+  },
+  {
+    "id": "pat_0020",
+    "mrn": "MRN-538758",
+    "firstName": "Ethan",
+    "lastName": "Cole",
+    "fullName": "Ethan Cole",
+    "initials": "EC",
+    "dateOfBirth": "1943-05-21",
+    "age": 83,
+    "gender": "Male",
+    "bloodType": "AB+",
+    "phone": "(370) 555-4221",
+    "email": "ethan.cole@example.com",
+    "address": {
+      "street": "2458 Commonwealth Ave",
+      "city": "Boston",
+      "state": "MA",
+      "zip": "02121"
+    },
+    "insurance": {
+      "provider": "UnitedHealthcare",
+      "plan": "Choice Plus",
+      "memberId": "M277671047",
+      "groupNumber": "GRP-27668"
+    },
+    "emergencyContact": {
+      "name": "Marco Cole",
+      "relationship": "Sibling",
+      "phone": "(806) 555-9966"
+    },
+    "primaryPhysicianId": "doc_004",
+    "department": "Oncology",
+    "status": "Observation",
+    "riskLevel": "Moderate",
+    "allergies": [
+      "Shellfish",
+      "Peanuts"
+    ],
+    "conditions": [
+      "Coronary artery disease",
+      "Generalized anxiety disorder"
+    ],
+    "vitals": {
+      "heightCm": 187,
+      "weightKg": 77,
+      "bmi": 22,
+      "bloodPressure": "135/70",
+      "heartRate": 95,
+      "temperatureC": 36.7,
+      "respiratoryRate": 14,
+      "oxygenSaturation": 95
+    },
+    "registeredAt": "2025-02-09T16:11:49.557Z",
+    "lastVisitOffsetMinutes": 210860,
+    "consultationCount": 1,
+    "tags": []
+  },
+  {
+    "id": "pat_0021",
+    "mrn": "MRN-582322",
+    "firstName": "Lucia",
+    "lastName": "Fernandez",
+    "fullName": "Lucia Fernandez",
+    "initials": "LF",
+    "dateOfBirth": "1980-11-05",
+    "age": 45,
+    "gender": "Female",
+    "bloodType": "A+",
+    "phone": "(228) 555-9438",
+    "email": "lucia.fernandez@example.com",
+    "address": {
+      "street": "135 Harborview Ln",
+      "city": "Cambridge",
+      "state": "MA",
+      "zip": "02124"
+    },
+    "insurance": {
+      "provider": "Cigna",
+      "plan": "LocalPlus",
+      "memberId": "H184097352",
+      "groupNumber": "GRP-21432"
+    },
+    "emergencyContact": {
+      "name": "Lucia Fernandez",
+      "relationship": "Child",
+      "phone": "(359) 555-7458"
+    },
+    "primaryPhysicianId": "doc_004",
+    "department": "Oncology",
+    "status": "Active",
+    "riskLevel": "Low",
+    "allergies": [
+      "Shellfish",
+      "Aspirin"
+    ],
+    "conditions": [],
+    "vitals": {
+      "heightCm": 158,
+      "weightKg": 93,
+      "bmi": 37.3,
+      "bloodPressure": "151/82",
+      "heartRate": 83,
+      "temperatureC": 36.6,
+      "respiratoryRate": 20,
+      "oxygenSaturation": 98
+    },
+    "registeredAt": "2022-09-11T16:11:49.557Z",
+    "lastVisitOffsetMinutes": 77259,
+    "consultationCount": 1,
+    "tags": [
+      "Chronic care"
+    ]
+  },
+  {
+    "id": "pat_0022",
+    "mrn": "MRN-597529",
+    "firstName": "Daniel",
+    "lastName": "Kim",
+    "fullName": "Daniel Kim",
+    "initials": "DK",
+    "dateOfBirth": "1962-02-21",
+    "age": 64,
+    "gender": "Male",
+    "bloodType": "B-",
+    "phone": "(207) 555-4187",
+    "email": "daniel.kim@example.com",
+    "address": {
+      "street": "3586 Maple Grove Rd",
+      "city": "Manchester",
+      "state": "NH",
+      "zip": "03164"
+    },
+    "insurance": {
+      "provider": "Cigna",
+      "plan": "LocalPlus",
+      "memberId": "M343748380",
+      "groupNumber": "GRP-90381"
+    },
+    "emergencyContact": {
+      "name": "Benjamin Kim",
+      "relationship": "Child",
+      "phone": "(358) 555-5472"
+    },
+    "primaryPhysicianId": "doc_004",
+    "department": "Oncology",
+    "status": "Stable",
+    "riskLevel": "Moderate",
+    "allergies": [
+      "Sulfa drugs",
+      "Penicillin"
+    ],
+    "conditions": [
+      "Major depressive disorder",
+      "Asthma",
+      "Vitamin D deficiency"
+    ],
+    "vitals": {
+      "heightCm": 162,
+      "weightKg": 64,
+      "bmi": 24.4,
+      "bloodPressure": "132/96",
+      "heartRate": 79,
+      "temperatureC": 36.6,
+      "respiratoryRate": 18,
+      "oxygenSaturation": 100
+    },
+    "registeredAt": "2023-07-23T16:11:49.557Z",
+    "lastVisitOffsetMinutes": 34915,
+    "consultationCount": 3,
+    "tags": []
+  },
+  {
+    "id": "pat_0023",
+    "mrn": "MRN-304926",
+    "firstName": "Zara",
+    "lastName": "Khan",
+    "fullName": "Zara Khan",
+    "initials": "ZK",
+    "dateOfBirth": "1979-04-06",
+    "age": 47,
+    "gender": "Female",
+    "bloodType": "O+",
+    "phone": "(890) 555-2359",
+    "email": "zara.khan@example.com",
+    "address": {
+      "street": "926 Willow Bend",
+      "city": "Portland",
+      "state": "ME",
+      "zip": "04127"
+    },
+    "insurance": {
+      "provider": "UnitedHealthcare",
+      "plan": "Choice Plus",
+      "memberId": "H560977123",
+      "groupNumber": "GRP-87739"
+    },
+    "emergencyContact": {
+      "name": "Thomas Khan",
+      "relationship": "Spouse",
+      "phone": "(966) 555-9995"
+    },
+    "primaryPhysicianId": "doc_001",
+    "department": "Cardiology",
+    "status": "In Progress",
+    "riskLevel": "Moderate",
+    "allergies": [],
+    "conditions": [
+      "Generalized anxiety disorder",
+      "Hypothyroidism",
+      "Major depressive disorder"
+    ],
+    "vitals": {
+      "heightCm": 184,
+      "weightKg": 82,
+      "bmi": 24.2,
+      "bloodPressure": "125/69",
+      "heartRate": 65,
+      "temperatureC": 36.6,
+      "respiratoryRate": 17,
+      "oxygenSaturation": 100
+    },
+    "registeredAt": "2025-03-26T16:11:49.557Z",
+    "lastVisitOffsetMinutes": 241599,
+    "consultationCount": 1,
+    "tags": [
+      "VIP"
+    ]
+  },
+  {
+    "id": "pat_0024",
+    "mrn": "MRN-746391",
+    "firstName": "Benjamin",
+    "lastName": "Foster",
+    "fullName": "Benjamin Foster",
+    "initials": "BF",
+    "dateOfBirth": "1978-02-11",
+    "age": 48,
+    "gender": "Male",
+    "bloodType": "O+",
+    "phone": "(657) 555-5401",
+    "email": "benjamin.foster@example.com",
+    "address": {
+      "street": "2374 Oakwood Dr",
+      "city": "Cambridge",
+      "state": "MA",
+      "zip": "02122"
+    },
+    "insurance": {
+      "provider": "UnitedHealthcare",
+      "plan": "Choice Plus",
+      "memberId": "X874846990",
+      "groupNumber": "GRP-85961"
+    },
+    "emergencyContact": {
+      "name": "Hannah Foster",
+      "relationship": "Parent",
+      "phone": "(476) 555-9342"
+    },
+    "primaryPhysicianId": "doc_002",
+    "department": "Endocrinology",
+    "status": "Active",
+    "riskLevel": "Low",
+    "allergies": [
+      "Codeine",
+      "Ibuprofen"
+    ],
+    "conditions": [],
+    "vitals": {
+      "heightCm": 169,
+      "weightKg": 83,
+      "bmi": 29.1,
+      "bloodPressure": "136/79",
+      "heartRate": 89,
+      "temperatureC": 36.6,
+      "respiratoryRate": 20,
+      "oxygenSaturation": 98
+    },
+    "registeredAt": "2026-02-02T16:11:49.557Z",
+    "lastVisitOffsetMinutes": 3796,
+    "consultationCount": 3,
+    "tags": []
+  }
+]
